@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mon Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-body">
+
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#projets">Projets</a></li>
+            <li><a href="veille.html">Veille</a></li>
+        </ul>
+        <a href="contact.html" class="btn-login" style="text-decoration: none; display: inline-block;">Me contacter</a>
+    </nav>
+
+    <section class="contact-container">
+        <div class="contact-card">
+            <h1>ENTRER EN CONTACT</h1>
+            <p>Envoyez-moi un message.</p>
+            
+            <form action="#" class="contact-form">
+                <div class="input-group">
+                    <label for="name">Nom Complet</label>
+                    <input type="text" id="name" placeholder="Ex: Nathan Drake" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Adresse E-mail</label>
+                    <input type="email" id="email" placeholder="votre@email.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Votre Message</label>
+                    <textarea id="message" rows="5" placeholder="Parlez-moi de votre projet..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Envoyer le signal</button>
+            </form>
+
+            <div class="social-links">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter / X</a>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
